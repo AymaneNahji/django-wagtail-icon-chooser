@@ -1,0 +1,1 @@
+# No database models — this app is blocks + static assets only.

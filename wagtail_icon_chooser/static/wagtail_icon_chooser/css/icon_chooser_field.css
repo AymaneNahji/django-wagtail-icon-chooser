@@ -1,0 +1,39 @@
+.icon-chooser-field-wrap {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 0;
+  max-width: 100%;
+}
+
+.icon-chooser-prefix {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.25rem;
+  padding: 8px 10px;
+  border: 1px solid var(--w-color-border-field-default);
+  border-right: 0;
+  border-radius: 4px 0 0 4px;
+  background: var(--w-color-surface-header);
+  color: var(--w-color-text-label);
+  font-size: 14px;
+  line-height: 1;
+  flex: 0 0 auto;
+}
+
+.icon-chooser-prefix svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+  stroke: currentColor;
+}
+
+.icon-chooser-field-wrap input[data-icon-chooser="true"] {
+  border-radius: 0 4px 4px 0;
+  flex: 1;
+  min-width: 8rem;
+}
+
+.icon-chooser-trigger {
+  margin-left: 8px;
+}

@@ -1,0 +1,22 @@
+# English — wagtail_icon_chooser
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Select an icon"
+msgstr "Select an icon"
+
+msgid "Choose icon"
+msgstr "Choose icon"
+
+msgid "Search icons..."
+msgstr "Search icons..."
+
+msgid "Close"
+msgstr "Close"
+
+msgid "No icons match your search."
+msgstr "No icons match your search."

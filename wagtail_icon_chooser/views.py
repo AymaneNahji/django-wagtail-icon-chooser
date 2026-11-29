@@ -1,0 +1,1 @@
+# No views — icon selection is client-side in the Wagtail admin.
