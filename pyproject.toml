@@ -11,6 +11,11 @@ requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "Aymane Nahji", email = "aymanenahjidev@gmail.com" }]
 keywords = ["wagtail", "django", "lucide", "icons", "cms"]
+
+[project.urls]
+Homepage = "https://github.com/AymaneNahji/django-wagtail-icon-chooser"
+Documentation = "https://github.com/AymaneNahji/django-wagtail-icon-chooser#readme"
+Repository = "https://github.com/AymaneNahji/django-wagtail-icon-chooser"
 classifiers = [
   "Development Status :: 4 - Beta",
   "Environment :: Web Environment",
