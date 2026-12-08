@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "django-wagtail-icon-chooser"
-version = "0.1.1"
+version = "0.1.2"
 description = "Searchable multi-library icon chooser for Wagtail admin (CDN-loaded sets)"
 readme = "README.md"
 requires-python = ">=3.11"
