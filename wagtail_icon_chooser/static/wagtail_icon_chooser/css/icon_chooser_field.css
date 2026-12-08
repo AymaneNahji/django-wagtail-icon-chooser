@@ -28,6 +28,12 @@
   stroke: currentColor;
 }
 
+.icon-chooser-prefix i {
+  font-size: 18px;
+  line-height: 1;
+  display: block;
+}
+
 .icon-chooser-field-wrap input[data-icon-chooser="true"] {
   border-radius: 0 4px 4px 0;
   flex: 1;

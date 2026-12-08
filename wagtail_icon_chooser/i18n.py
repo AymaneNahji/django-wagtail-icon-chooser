@@ -12,6 +12,8 @@ def _message_catalog() -> dict[str, str]:
         "searchPlaceholder": _("Search icons..."),
         "close": _("Close"),
         "noMatch": _("No icons match your search."),
+        "allLibraries": _("All libraries"),
+        "library": _("Library"),
     }
 
 

@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "django-wagtail-icon-chooser"
 version = "0.1.1"
-description = "Searchable Lucide icon chooser for Wagtail admin fields and StreamFields"
+description = "Searchable multi-library icon chooser for Wagtail admin (CDN-loaded sets)"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
